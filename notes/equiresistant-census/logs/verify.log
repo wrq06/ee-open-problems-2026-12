@@ -1,0 +1,41 @@
+=== Equiresistant census checker ===
+PASS: tree_star_equi — 1
+PASS: tree_path_equi — 1
+PASS: bridge_dumbbell_not_equi
+PASS: bridge_foster_identity — r_bridge=1 & Foster => m=n-1
+PASS: unicyclic_hits_are_cycles — count=8
+PASS: bicyclic_exact_DFw — 2/3
+PASS: bicyclic_exact_DQ{ — 2/3
+PASS: bicyclic_exact_F?ov_ — 3/4
+PASS: bicyclic_exact_GCOf?w — 7/9
+PASS: bicyclic_exact_H?`DA_{ — 4/5
+PASS: bicyclic_count_n_le_10 — found=['DFw', 'DQ{', 'F?ov_', 'GCOf?w', 'H?`DA_{']
+PASS: K23_no_cut
+PASS: theta333_no_cut
+PASS: theta333_not_edge_transitive_deg — hubs deg3, middle edges deg2-deg2
+PASS: K_2_3_equi — 2/3
+PASS: K_3_3_equi — 5/9
+PASS: K_2_7_equi — 4/7
+PASS: K_4_5_equi — 2/5
+PASS: census_n3_count — 1
+PASS: census_n3_equi — 1
+PASS: census_n4_count — 3
+PASS: census_n4_equi — 2
+PASS: census_n5_count — 11
+PASS: census_n5_equi — 4
+PASS: census_n6_count — 61
+PASS: census_n6_equi — 6
+PASS: census_n7_count — 507
+PASS: census_n7_equi — 11
+PASS: census_n8_count — 7442
+PASS: census_n8_equi — 10
+PASS: cert_n9_seen
+PASS: cert_n9_equi
+PASS: cert_n9_each_exact — 33 ok
+PASS: cert_n10_seen
+PASS: cert_n10_equi
+PASS: cert_n10_each_exact — 28 ok
+---
+PASS count: 36
+FAIL count: 0
+OVERALL: PASS

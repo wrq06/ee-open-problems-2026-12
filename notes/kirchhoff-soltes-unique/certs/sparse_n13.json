@@ -1,0 +1,10 @@
+{
+  "n": 13,
+  "res": 0,
+  "mod": 1,
+  "tol": 1e-06,
+  "graphs_seen": 122659,
+  "float_hits": 0,
+  "exact_soltes": [],
+  "elapsed_sec": 6.066534042358398
+}

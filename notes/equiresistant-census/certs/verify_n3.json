@@ -1,0 +1,50 @@
+{
+  "n": 3,
+  "res": 0,
+  "mod": 1,
+  "tol": 1e-08,
+  "graphs_seen": 1,
+  "float_hits": 1,
+  "exact_equiresistant": [
+    {
+      "graph6": "Bw",
+      "class": "unicyclic",
+      "details": {
+        "n": 3,
+        "m": 3,
+        "target": "2/3",
+        "tau": "3",
+        "degrees": [
+          2,
+          2,
+          2
+        ],
+        "is_equiresistant": true,
+        "edge_resistances": [
+          {
+            "edge": [
+              0,
+              1
+            ],
+            "r": "2/3"
+          },
+          {
+            "edge": [
+              0,
+              2
+            ],
+            "r": "2/3"
+          },
+          {
+            "edge": [
+              1,
+              2
+            ],
+            "r": "2/3"
+          }
+        ]
+      }
+    }
+  ],
+  "elapsed_sec": 0.0006701946258544922
+}

@@ -1,0 +1,24 @@
+=== Robust cyclic covers k=13 f=2 checker ===
+PASS: counting_even_le_52 — 52
+PASS: counting_odd_le_53 — 53
+PASS: witness_44_len — [0, 1, 2, 3, 5, 9, 11, 14, 21, 25, 31, 32, 36]
+PASS: witness_45_len — [0, 1, 2, 3, 5, 7, 16, 21, 28, 29, 35, 36, 39]
+PASS: witness_44_robust
+PASS: witness_45_robust
+PASS: excl_receipt_v46 — exclusion n 46 k 13 f 2 nodes 283798493
+PASS: excl_receipt_v47 — exclusion n 47 k 13 f 2 nodes 335943828
+PASS: excl_receipt_v48 — exclusion n 48 k 13 f 2 nodes 136484066
+PASS: excl_receipt_v49 — exclusion n 49 k 13 f 2 nodes 142642091
+PASS: excl_receipt_v50 — exclusion n 50 k 13 f 2 nodes 24851300
+PASS: excl_receipt_v51 — exclusion n 51 k 13 f 2 nodes 28012182
+PASS: excl_receipt_v52 — exclusion n 52 k 13 f 2 nodes 569682
+PASS: excl_receipt_v53 — exclusion n 53 k 13 f 2 nodes 440647
+PASS: live_excl_v50 — exclusion n 50 k 13 f 2 nodes 24851300
+PASS: live_excl_v51 — exclusion n 51 k 13 f 2 nodes 28012182
+PASS: live_excl_v52 — exclusion n 52 k 13 f 2 nodes 569682
+PASS: live_excl_v53 — exclusion n 53 k 13 f 2 nodes 440647
+PASS: finite_claim_44_and_45 — max even period 44 and max odd period 45, given the solver exclusions
+---
+PASS count: 19
+FAIL count: 0
+OVERALL: PASS

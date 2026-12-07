@@ -1,0 +1,113 @@
+{
+  "shards": [
+    {
+      "n": 10,
+      "res": 0,
+      "mod": 12,
+      "graphs_seen": 865230,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 57.79810166358948
+    },
+    {
+      "n": 10,
+      "res": 1,
+      "mod": 12,
+      "graphs_seen": 614124,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 42.94502830505371
+    },
+    {
+      "n": 10,
+      "res": 2,
+      "mod": 12,
+      "graphs_seen": 602940,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 46.34130072593689
+    },
+    {
+      "n": 10,
+      "res": 3,
+      "mod": 12,
+      "graphs_seen": 1030642,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 64.42360520362854
+    },
+    {
+      "n": 10,
+      "res": 4,
+      "mod": 12,
+      "graphs_seen": 947561,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 63.56378650665283
+    },
+    {
+      "n": 10,
+      "res": 5,
+      "mod": 12,
+      "graphs_seen": 701762,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 48.77595615386963
+    },
+    {
+      "n": 10,
+      "res": 6,
+      "mod": 12,
+      "graphs_seen": 986010,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 63.29443597793579
+    },
+    {
+      "n": 10,
+      "res": 7,
+      "mod": 12,
+      "graphs_seen": 830065,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 56.96640992164612
+    },
+    {
+      "n": 10,
+      "res": 8,
+      "mod": 12,
+      "graphs_seen": 584620,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 47.68867611885071
+    },
+    {
+      "n": 10,
+      "res": 9,
+      "mod": 12,
+      "graphs_seen": 900486,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 59.81307816505432
+    },
+    {
+      "n": 10,
+      "res": 10,
+      "mod": 12,
+      "graphs_seen": 936236,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 63.69817137718201
+    },
+    {
+      "n": 10,
+      "res": 11,
+      "mod": 12,
+      "graphs_seen": 743866,
+      "float_hits": 0,
+      "exact_soltes": [],
+      "elapsed_sec": 51.11881685256958
+    }
+  ],
+  "total_seen": 9743542
+}

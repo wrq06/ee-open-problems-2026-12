@@ -1,0 +1,5 @@
+{
+  "for_n_ge_4": "S={(0,hub),(1,hub)}",
+  "W3": "any 3 edges of K4 that separate; exhaustive opt=3",
+  "model": "Fiedorowicz\u2013Basu arXiv:2512.23527 open-circuit single edge deletion"
+}

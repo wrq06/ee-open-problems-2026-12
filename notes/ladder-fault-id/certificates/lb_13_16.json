@@ -1,0 +1,30 @@
+[
+  {
+    "m": 13,
+    "no_size2": true,
+    "status": "INFEASIBLE",
+    "construct_sep": true,
+    "ok": true
+  },
+  {
+    "m": 14,
+    "no_size2": true,
+    "status": "INFEASIBLE",
+    "construct_sep": true,
+    "ok": true
+  },
+  {
+    "m": 15,
+    "no_size2": true,
+    "status": "INFEASIBLE",
+    "construct_sep": true,
+    "ok": true
+  },
+  {
+    "m": 16,
+    "no_size2": true,
+    "status": "INFEASIBLE",
+    "construct_sep": true,
+    "ok": true
+  }
+]

@@ -1,0 +1,37 @@
+=== Distance lemma (spoke locating) ===
+PASS dist-lemma n=3
+PASS dist-lemma n=4
+PASS dist-lemma n=5
+PASS dist-lemma n=6
+PASS dist-lemma n=7
+PASS dist-lemma n=8
+PASS dist-lemma n=9
+PASS dist-lemma n=10
+PASS dist-lemma n=11
+PASS dist-lemma n=12
+PASS dist-lemma n=80
+=== Green-function construction (exact) ===
+PASS green n=4 decay=True spoke=4/4 rim=4/4 inter=0
+PASS green n=5 decay=True spoke=5/5 rim=5/5 inter=0
+PASS green n=6 decay=True spoke=6/6 rim=6/6 inter=0
+PASS green n=7 decay=True spoke=7/7 rim=7/7 inter=0
+PASS green n=8 decay=True spoke=8/8 rim=8/8 inter=0
+PASS green n=9 decay=True spoke=9/9 rim=9/9 inter=0
+PASS green n=10 decay=True spoke=10/10 rim=10/10 inter=0
+PASS green n=11 decay=True spoke=11/11 rim=11/11 inter=0
+PASS green n=12 decay=True spoke=12/12 rim=12/12 inter=0
+PASS green n=40 decay=True spoke=40/40 rim=40/40 inter=0
+Green summary n=4..40: all_ok=True
+=== Lower bound: every single probe collides (n=4..N) ===
+PASS one-probe LB n=4 bad=[]
+PASS one-probe LB n=5 bad=[]
+PASS one-probe LB n=6 bad=[]
+PASS one-probe LB n=7 bad=[]
+PASS one-probe LB n=8 bad=[]
+PASS one-probe LB n=9 bad=[]
+PASS one-probe LB n=10 bad=[]
+PASS one-probe LB n=24 bad=[]
+=== W_3 exhaustive ===
+PASS W3 opt=(3, ((0, 1), (0, 2), (0, 3)))
+
+OVERALL: PASS {'dist_lemma': True, 'green': True, 'one_probe_lb': True, 'W3': True, 'all_ok': True}

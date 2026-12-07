@@ -1,0 +1,81 @@
+{
+  "biconnected_full": {
+    "3": {
+      "graphs_seen": 1,
+      "float_hits": 0,
+      "exact_soltes_graph6": [],
+      "elapsed_sec": 0.0005252361297607422
+    },
+    "4": {
+      "graphs_seen": 3,
+      "float_hits": 0,
+      "exact_soltes_graph6": [],
+      "elapsed_sec": 0.0005633831024169922
+    },
+    "5": {
+      "graphs_seen": 10,
+      "float_hits": 1,
+      "exact_soltes_graph6": [
+        "DUW"
+      ],
+      "elapsed_sec": 0.0035109519958496094
+    },
+    "6": {
+      "graphs_seen": 56,
+      "float_hits": 0,
+      "exact_soltes_graph6": [],
+      "elapsed_sec": 0.002673625946044922
+    },
+    "7": {
+      "graphs_seen": 468,
+      "float_hits": 0,
+      "exact_soltes_graph6": [],
+      "elapsed_sec": 0.016973018646240234
+    },
+    "8": {
+      "graphs_seen": 7123,
+      "float_hits": 0,
+      "exact_soltes_graph6": [],
+      "elapsed_sec": 0.2784156799316406
+    },
+    "9": {
+      "graphs_seen": 194066,
+      "float_hits": 0,
+      "exact_soltes_graph6": [],
+      "elapsed_sec": 7.996190071105957
+    },
+    "10": {
+      "graphs_seen": 9743542,
+      "float_hits": 0,
+      "exact_soltes_graph6": [],
+      "elapsed_sec_max_shard": 64.42360520362854,
+      "shards": 12
+    }
+  },
+  "sparse": {
+    "11": {
+      "max_edges": 15,
+      "graphs_seen": 19934,
+      "float_hits": 0,
+      "exact_soltes_graph6": []
+    },
+    "12": {
+      "max_edges": 16,
+      "graphs_seen": 51454,
+      "float_hits": 0,
+      "exact_soltes_graph6": []
+    },
+    "13": {
+      "max_edges": 17,
+      "graphs_seen": 122659,
+      "float_hits": 0,
+      "exact_soltes_graph6": []
+    },
+    "14": {
+      "max_edges": 18,
+      "graphs_seen": 273879,
+      "float_hits": 0,
+      "exact_soltes_graph6": []
+    }
+  }
+}

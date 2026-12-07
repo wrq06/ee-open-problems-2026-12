@@ -1,0 +1,52 @@
+{
+  "3": {
+    "seen": 1,
+    "float_hits": 0,
+    "exact": [],
+    "sec": 0.0
+  },
+  "4": {
+    "seen": 3,
+    "float_hits": 0,
+    "exact": [],
+    "sec": 0.001
+  },
+  "5": {
+    "seen": 10,
+    "float_hits": 1,
+    "exact": [
+      "DUW"
+    ],
+    "sec": 0.003
+  },
+  "6": {
+    "seen": 56,
+    "float_hits": 0,
+    "exact": [],
+    "sec": 0.003
+  },
+  "7": {
+    "seen": 468,
+    "float_hits": 0,
+    "exact": [],
+    "sec": 0.018
+  },
+  "8": {
+    "seen": 7123,
+    "float_hits": 0,
+    "exact": [],
+    "sec": 0.259
+  },
+  "9": {
+    "seen": 194066,
+    "float_hits": 0,
+    "exact": [],
+    "sec": 7.73
+  },
+  "10": {
+    "seen": 9743542,
+    "float_hits": 0,
+    "exact": [],
+    "sec": 409.967
+  }
+}

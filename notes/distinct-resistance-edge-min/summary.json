@@ -1,0 +1,71 @@
+{
+  "theorem": "e(n)=ceil(3n/2) for n in {9,10,11,12,13,14,15,16,18}",
+  "lower_bound": "e(n)>=ceil(3n/2) for all n>=2",
+  "prior": "IBM Ponder This 2025-03 settled n=10 and n=12",
+  "witnesses": [
+    {
+      "n": 9,
+      "e": 14,
+      "ceil_3n/2": 14,
+      "pairs": 36,
+      "file": "witness9.txt"
+    },
+    {
+      "n": 10,
+      "e": 15,
+      "ceil_3n/2": 15,
+      "pairs": 45,
+      "file": "witness10.txt"
+    },
+    {
+      "n": 11,
+      "e": 17,
+      "ceil_3n/2": 17,
+      "pairs": 55,
+      "file": "witness11.txt"
+    },
+    {
+      "n": 12,
+      "e": 18,
+      "ceil_3n/2": 18,
+      "pairs": 66,
+      "file": "witness12.txt"
+    },
+    {
+      "n": 13,
+      "e": 20,
+      "ceil_3n/2": 20,
+      "pairs": 78,
+      "file": "witness13.txt"
+    },
+    {
+      "n": 14,
+      "e": 21,
+      "ceil_3n/2": 21,
+      "pairs": 91,
+      "file": "witness14.txt"
+    },
+    {
+      "n": 15,
+      "e": 23,
+      "ceil_3n/2": 23,
+      "pairs": 105,
+      "file": "witness15.txt"
+    },
+    {
+      "n": 16,
+      "e": 24,
+      "ceil_3n/2": 24,
+      "pairs": 120,
+      "file": "witness16.txt"
+    },
+    {
+      "n": 18,
+      "e": 27,
+      "ceil_3n/2": 27,
+      "pairs": 153,
+      "file": "witness18.txt"
+    }
+  ],
+  "verify": "python3 verify.py  -> PASS 117 FAIL 0"
+}

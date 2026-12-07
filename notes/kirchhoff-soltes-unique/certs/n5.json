@@ -1,0 +1,48 @@
+{
+  "n": 5,
+  "res": 0,
+  "mod": 1,
+  "tol": 1e-06,
+  "graphs_seen": 10,
+  "float_hits": 1,
+  "float_hits_graph6": [
+    "DUW"
+  ],
+  "exact_soltes": [
+    {
+      "graph6": "DUW",
+      "details": {
+        "Kf": "10",
+        "per_vertex": [
+          {
+            "v": 0,
+            "Kf_Gv": "10",
+            "equal": true
+          },
+          {
+            "v": 1,
+            "Kf_Gv": "10",
+            "equal": true
+          },
+          {
+            "v": 2,
+            "Kf_Gv": "10",
+            "equal": true
+          },
+          {
+            "v": 3,
+            "Kf_Gv": "10",
+            "equal": true
+          },
+          {
+            "v": 4,
+            "Kf_Gv": "10",
+            "equal": true
+          }
+        ],
+        "is_soltes": true
+      }
+    }
+  ],
+  "elapsed_sec": 0.0035109519958496094
+}
