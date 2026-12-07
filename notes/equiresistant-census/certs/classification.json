@@ -1,0 +1,2136 @@
+[
+  {
+    "graph6": "Bw",
+    "n": 3,
+    "m": 3,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n",
+      "K_n"
+    ],
+    "target": "2/3"
+  },
+  {
+    "graph6": "C]",
+    "n": 4,
+    "m": 4,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n",
+      "K_{2,2}",
+      "CL_2"
+    ],
+    "target": "3/4"
+  },
+  {
+    "graph6": "C~",
+    "n": 4,
+    "m": 6,
+    "cyclomatic": 3,
+    "degrees": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_n"
+    ],
+    "target": "3/6"
+  },
+  {
+    "graph6": "DFw",
+    "n": 5,
+    "m": 6,
+    "cyclomatic": 2,
+    "degrees": [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{2,3}"
+    ],
+    "target": "4/6"
+  },
+  {
+    "graph6": "DQ{",
+    "n": 5,
+    "m": 6,
+    "cyclomatic": 2,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "C3 v C3"
+    ],
+    "target": "4/6"
+  },
+  {
+    "graph6": "DUW",
+    "n": 5,
+    "m": 5,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n"
+    ],
+    "target": "4/5"
+  },
+  {
+    "graph6": "D~{",
+    "n": 5,
+    "m": 10,
+    "cyclomatic": 6,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_n"
+    ],
+    "target": "4/10"
+  },
+  {
+    "graph6": "E?~o",
+    "n": 6,
+    "m": 8,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{2,4}"
+    ],
+    "target": "5/8"
+  },
+  {
+    "graph6": "EEh_",
+    "n": 6,
+    "m": 6,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n"
+    ],
+    "target": "5/6"
+  },
+  {
+    "graph6": "EFz_",
+    "n": 6,
+    "m": 9,
+    "cyclomatic": 4,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{3,3}"
+    ],
+    "target": "5/9"
+  },
+  {
+    "graph6": "EQ~o",
+    "n": 6,
+    "m": 10,
+    "cyclomatic": 5,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "5/10"
+  },
+  {
+    "graph6": "E]~o",
+    "n": 6,
+    "m": 12,
+    "cyclomatic": 7,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "5/12"
+  },
+  {
+    "graph6": "E~~w",
+    "n": 6,
+    "m": 15,
+    "cyclomatic": 10,
+    "degrees": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_n"
+    ],
+    "target": "5/15"
+  },
+  {
+    "graph6": "F?B~o",
+    "n": 7,
+    "m": 10,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{2,5}"
+    ],
+    "target": "6/10"
+  },
+  {
+    "graph6": "F?`vo",
+    "n": 7,
+    "m": 9,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "6/9"
+  },
+  {
+    "graph6": "F?ov_",
+    "n": 7,
+    "m": 8,
+    "cyclomatic": 2,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "C4 v C4"
+    ],
+    "target": "6/8"
+  },
+  {
+    "graph6": "F?o~_",
+    "n": 7,
+    "m": 9,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "6/9"
+  },
+  {
+    "graph6": "F?~v_",
+    "n": 7,
+    "m": 12,
+    "cyclomatic": 6,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{3,4}"
+    ],
+    "target": "6/12"
+  },
+  {
+    "graph6": "FCOfw",
+    "n": 7,
+    "m": 9,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "6/9"
+  },
+  {
+    "graph6": "FCQrW",
+    "n": 7,
+    "m": 9,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "6/9"
+  },
+  {
+    "graph6": "FCp`_",
+    "n": 7,
+    "m": 7,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n"
+    ],
+    "target": "6/7"
+  },
+  {
+    "graph6": "FCXf_",
+    "n": 7,
+    "m": 9,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "6/9"
+  },
+  {
+    "graph6": "FQhVw",
+    "n": 7,
+    "m": 12,
+    "cyclomatic": 6,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "6/12"
+  },
+  {
+    "graph6": "F~~~w",
+    "n": 7,
+    "m": 21,
+    "cyclomatic": 15,
+    "degrees": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_n"
+    ],
+    "target": "6/21"
+  },
+  {
+    "graph6": "G??F~w",
+    "n": 8,
+    "m": 12,
+    "cyclomatic": 5,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{2,6}"
+    ],
+    "target": "7/12"
+  },
+  {
+    "graph6": "G?B~vo",
+    "n": 8,
+    "m": 15,
+    "cyclomatic": 8,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{3,5}"
+    ],
+    "target": "7/15"
+  },
+  {
+    "graph6": "G?qa`_",
+    "n": 8,
+    "m": 8,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n"
+    ],
+    "target": "7/8"
+  },
+  {
+    "graph6": "G?zTb_",
+    "n": 8,
+    "m": 12,
+    "cyclomatic": 5,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "CL_4"
+    ],
+    "target": "7/12"
+  },
+  {
+    "graph6": "G?~vf_",
+    "n": 8,
+    "m": 16,
+    "cyclomatic": 9,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{4,4}"
+    ],
+    "target": "7/16"
+  },
+  {
+    "graph6": "GCOf?w",
+    "n": 8,
+    "m": 9,
+    "cyclomatic": 2,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "7/9"
+  },
+  {
+    "graph6": "GCQr^o",
+    "n": 8,
+    "m": 14,
+    "cyclomatic": 7,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "7/14"
+  },
+  {
+    "graph6": "GCXnf_",
+    "n": 8,
+    "m": 14,
+    "cyclomatic": 7,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "7/14"
+  },
+  {
+    "graph6": "G]~v~w",
+    "n": 8,
+    "m": 24,
+    "cyclomatic": 17,
+    "degrees": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "7/24"
+  },
+  {
+    "graph6": "G~~~~{",
+    "n": 8,
+    "m": 28,
+    "cyclomatic": 21,
+    "degrees": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_n"
+    ],
+    "target": "7/28"
+  },
+  {
+    "graph6": "H???F~}",
+    "n": 9,
+    "m": 14,
+    "cyclomatic": 6,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      7,
+      7
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{2,7}"
+    ],
+    "target": "8/14"
+  },
+  {
+    "graph6": "H??F?z{",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H??FeW{",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H??F~z{",
+    "n": 9,
+    "m": 18,
+    "cyclomatic": 10,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{3,6}"
+    ],
+    "target": "8/18"
+  },
+  {
+    "graph6": "H?AA@r}",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      7
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?AADxy",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?AB?v{",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?ABBq]",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?AFCp{",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?ABcXx",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?BE@rw",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?B@`zI",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?B~vrw",
+    "n": 9,
+    "m": 20,
+    "cyclomatic": 12,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{4,5}"
+    ],
+    "target": "8/20"
+  },
+  {
+    "graph6": "H?`@?b~",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      8
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?`@Cpv",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?`DA_{",
+    "n": 9,
+    "m": 10,
+    "cyclomatic": 2,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "C5 v C5"
+    ],
+    "target": "8/10"
+  },
+  {
+    "graph6": "H?`@`b{",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?`@cTt",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?`@dps",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?`DdbK",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?`DeGx",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?`DQgr",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 3,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "H?bB@_W",
+    "n": 9,
+    "m": 9,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n"
+    ],
+    "target": "8/9"
+  },
+  {
+    "graph6": "H?aNf`{",
+    "n": 9,
+    "m": 16,
+    "cyclomatic": 8,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "8/16"
+  },
+  {
+    "graph6": "H?r@`bo",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "HCOceQd",
+    "n": 9,
+    "m": 12,
+    "cyclomatic": 4,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 3,
+    "family": [
+      "?"
+    ],
+    "target": "8/12"
+  },
+  {
+    "graph6": "HCOcbZ}",
+    "n": 9,
+    "m": 16,
+    "cyclomatic": 8,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      7
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/16"
+  },
+  {
+    "graph6": "HCQRRQv",
+    "n": 9,
+    "m": 16,
+    "cyclomatic": 8,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/16"
+  },
+  {
+    "graph6": "HEhbtjK",
+    "n": 9,
+    "m": 18,
+    "cyclomatic": 10,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "8/18"
+  },
+  {
+    "graph6": "HFzf~z{",
+    "n": 9,
+    "m": 27,
+    "cyclomatic": 19,
+    "degrees": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "8/27"
+  },
+  {
+    "graph6": "HQhTQj~",
+    "n": 9,
+    "m": 20,
+    "cyclomatic": 12,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      8
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "8/20"
+  },
+  {
+    "graph6": "HQhV~z{",
+    "n": 9,
+    "m": 24,
+    "cyclomatic": 16,
+    "degrees": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "8/24"
+  },
+  {
+    "graph6": "H~~~~~~",
+    "n": 9,
+    "m": 36,
+    "cyclomatic": 28,
+    "degrees": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_n"
+    ],
+    "target": "8/36"
+  },
+  {
+    "graph6": "I????B~~o",
+    "n": 10,
+    "m": 16,
+    "cyclomatic": 7,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      8,
+      8
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{2,8}"
+    ],
+    "target": "9/16"
+  },
+  {
+    "graph6": "I???F~}~_",
+    "n": 10,
+    "m": 21,
+    "cyclomatic": 12,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      7,
+      7,
+      7
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{3,7}"
+    ],
+    "target": "9/21"
+  },
+  {
+    "graph6": "I?`@dTU~?",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "I??E@_K~?",
+    "n": 10,
+    "m": 12,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "9/12"
+  },
+  {
+    "graph6": "I??E@bKN?",
+    "n": 10,
+    "m": 12,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "9/12"
+  },
+  {
+    "graph6": "ICOf~z{~?",
+    "n": 10,
+    "m": 27,
+    "cyclomatic": 18,
+    "degrees": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/27"
+  },
+  {
+    "graph6": "IUZurzmmo",
+    "n": 10,
+    "m": 30,
+    "cyclomatic": 21,
+    "degrees": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/30"
+  },
+  {
+    "graph6": "I??FCpSJ?",
+    "n": 10,
+    "m": 12,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/12"
+  },
+  {
+    "graph6": "I?BvUqw]?",
+    "n": 10,
+    "m": 20,
+    "cyclomatic": 11,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/20"
+  },
+  {
+    "graph6": "I]~v~z~~o",
+    "n": 10,
+    "m": 40,
+    "cyclomatic": 31,
+    "degrees": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/40"
+  },
+  {
+    "graph6": "I??F~z{~?",
+    "n": 10,
+    "m": 24,
+    "cyclomatic": 15,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{4,6}"
+    ],
+    "target": "9/24"
+  },
+  {
+    "graph6": "I?`DQhumO",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "I?aJb`o~?",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "I?B~vrw}?",
+    "n": 10,
+    "m": 25,
+    "cyclomatic": 16,
+    "degrees": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_{5,5}"
+    ],
+    "target": "9/25"
+  },
+  {
+    "graph6": "I?rFf_{N?",
+    "n": 10,
+    "m": 20,
+    "cyclomatic": 11,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/20"
+  },
+  {
+    "graph6": "ICOcaOc~w",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      9
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "ICOcaQuZW",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "ICOceQd^_",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      6
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "ICOceRkLo",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "I~~~~~~~w",
+    "n": 10,
+    "m": 45,
+    "cyclomatic": 36,
+    "degrees": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "K_n"
+    ],
+    "target": "9/45"
+  },
+  {
+    "graph6": "I?AB?r_FG",
+    "n": 10,
+    "m": 12,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 2,
+    "family": [
+      "?"
+    ],
+    "target": "9/12"
+  },
+  {
+    "graph6": "I?BDA_gE?",
+    "n": 10,
+    "m": 10,
+    "cyclomatic": 1,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "C_n"
+    ],
+    "target": "9/10"
+  },
+  {
+    "graph6": "ICOf@pSb?",
+    "n": 10,
+    "m": 15,
+    "cyclomatic": 6,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/15"
+  },
+  {
+    "graph6": "I?ACJpw~_",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      7
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 1,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "I?`@?boBo",
+    "n": 10,
+    "m": 12,
+    "cyclomatic": 3,
+    "degrees": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/12"
+  },
+  {
+    "graph6": "I?`@Eyy\\_",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "I?ouPjo{?",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  },
+  {
+    "graph6": "I?`bJaX}?",
+    "n": 10,
+    "m": 18,
+    "cyclomatic": 9,
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5
+    ],
+    "n_bridges": 0,
+    "n_cut_vertices": 0,
+    "family": [
+      "?"
+    ],
+    "target": "9/18"
+  }
+]

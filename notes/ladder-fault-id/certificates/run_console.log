@@ -1,0 +1,44 @@
+=== Construction A separation (theorem range m=2..16) ===
+PASS construct m=2 sep=True gap=2.000e+00 |E|=4
+PASS construct m=3 sep=True gap=2.500e-01 |E|=7
+PASS construct m=4 sep=True gap=8.696e-02 |E|=10
+PASS construct m=5 sep=True gap=1.667e-02 |E|=13
+PASS construct m=6 sep=True gap=6.079e-03 |E|=16
+PASS construct m=7 sep=True gap=1.190e-03 |E|=19
+PASS construct m=8 sep=True gap=4.356e-04 |E|=22
+PASS construct m=9 sep=True gap=8.544e-05 |E|=25
+PASS construct m=10 sep=True gap=3.127e-05 |E|=28
+PASS construct m=11 sep=True gap=6.134e-06 |E|=31
+PASS construct m=12 sep=True gap=2.245e-06 |E|=34
+PASS construct m=13 sep=True gap=4.404e-07 |E|=37
+PASS construct m=14 sep=True gap=1.612e-07 |E|=40
+PASS construct m=15 sep=True gap=3.162e-08 |E|=43
+PASS construct m=16 sep=True gap=1.157e-08 |E|=46
+=== Construction A float probe m=17..24 (informational; not in theorem) ===
+INFO construct m=17 sep=True gap=2.270e-09 (not scored)
+INFO construct m=18 sep=True gap=8.310e-10 (not scored)
+INFO construct m=19 sep=True gap=1.630e-10 (not scored)
+INFO construct m=20 sep=True gap=5.966e-11 (not scored)
+INFO construct m=21 sep=True gap=1.170e-11 (not scored)
+INFO construct m=22 sep=True gap=4.285e-12 (not scored)
+INFO construct m=23 sep=True gap=9.458e-13 (not scored)
+INFO construct m=24 sep=True gap=5.734e-13 (not scored)
+=== CP-SAT exact opt (m=2..12) ===
+PASS opt m=2 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=3 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=4 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=5 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=6 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=7 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=8 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=9 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=10 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=11 k=3 no2=True/INFEASIBLE status=OPTIMAL
+PASS opt m=12 k=3 no2=True/INFEASIBLE status=OPTIMAL
+=== Size-2 infeasibility m=13..16 ===
+PASS LB+UB m=13 no2=True/INFEASIBLE construct=True
+PASS LB+UB m=14 no2=True/INFEASIBLE construct=True
+PASS LB+UB m=15 no2=True/INFEASIBLE construct=True
+PASS LB+UB m=16 no2=True/INFEASIBLE construct=True
+
+OVERALL: PASS {'theorem': 'opt(L_m)=3 for 2<=m<=16; Construction A scored on m=2..16', 'all_ok': True, 'dependencies': ['numpy', 'ortools']}

@@ -1,0 +1,9 @@
+{
+  "results": {
+    "path": true,
+    "cycle": true,
+    "even_bits": true,
+    "odd_bits": true
+  },
+  "all_ok": true
+}

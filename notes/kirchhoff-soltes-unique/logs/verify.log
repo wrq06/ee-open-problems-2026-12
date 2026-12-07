@@ -1,0 +1,33 @@
+=== Kirchhoff Soltes uniqueness checker ===
+PASS: analytic_cycles_poly — fact=-(n - 5)*(n - 1)
+PASS: analytic_cycles_roots — roots=[1, 5]
+PASS: analytic_cycles_n3to20 — hits=[5]
+PASS: cut_vertex_bowtie_kernel — ker=2
+PASS: cut_vertex_not_float_soltes — bowtie rejected
+PASS: c5_float
+PASS: c5_exact — {'Kf': '10', 'per_vertex': [{'v': 0, 'Kf_Gv': '10', 'equal': True}, {'v': 1, 'Kf_Gv': '10', 'equal': True}, {'v': 2, 'Kf_Gv': '10', 'equal': True}, {'v': 3, 'Kf_Gv': '10', 'equal': True}, {'v': 4, 'Kf_Gv': '10', 'equal': True}], 'is_soltes': True}
+PASS: c5_is_cycle
+PASS: census_n3_count — seen=1
+PASS: census_n3_soltes — {'seen': 1, 'float_hits': 0, 'exact': [], 'sec': 0.0}
+PASS: census_n4_count — seen=3
+PASS: census_n4_soltes — {'seen': 3, 'float_hits': 0, 'exact': [], 'sec': 0.001}
+PASS: census_n5_count — seen=10
+PASS: census_n5_soltes — {'seen': 10, 'float_hits': 1, 'exact': ['DUW'], 'sec': 0.003}
+PASS: census_n6_count — seen=56
+PASS: census_n6_soltes — {'seen': 56, 'float_hits': 0, 'exact': [], 'sec': 0.003}
+PASS: census_n7_count — seen=468
+PASS: census_n7_soltes — {'seen': 468, 'float_hits': 0, 'exact': [], 'sec': 0.018}
+PASS: census_n8_count — seen=7123
+PASS: census_n8_soltes — {'seen': 7123, 'float_hits': 0, 'exact': [], 'sec': 0.259}
+PASS: census_n9_count — seen=194066
+PASS: census_n9_soltes — {'seen': 194066, 'float_hits': 0, 'exact': [], 'sec': 7.73}
+PASS: census_n10_count — seen=9743542
+PASS: census_n10_soltes — {'seen': 9743542, 'float_hits': 0, 'exact': [], 'sec': 409.967}
+PASS: sparse_n11_zero — seen=19934
+PASS: sparse_n12_zero — seen=51454
+PASS: sparse_n13_zero — seen=122659
+PASS: sparse_n14_zero — seen=273879
+---
+PASS count: 28
+FAIL count: 0
+OVERALL: PASS

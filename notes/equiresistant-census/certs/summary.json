@@ -1,0 +1,347 @@
+{
+  "by_n": {
+    "3": {
+      "graphs_seen": 1,
+      "float_hits": 1,
+      "exact_count": 1,
+      "exact_graph6": [
+        "Bw"
+      ],
+      "targets": [
+        "2/3"
+      ]
+    },
+    "4": {
+      "graphs_seen": 3,
+      "float_hits": 2,
+      "exact_count": 2,
+      "exact_graph6": [
+        "C]",
+        "C~"
+      ],
+      "targets": [
+        "3/4",
+        "1/2"
+      ]
+    },
+    "5": {
+      "graphs_seen": 11,
+      "float_hits": 4,
+      "exact_count": 4,
+      "exact_graph6": [
+        "DFw",
+        "DQ{",
+        "DUW",
+        "D~{"
+      ],
+      "targets": [
+        "2/3",
+        "2/3",
+        "4/5",
+        "2/5"
+      ]
+    },
+    "6": {
+      "graphs_seen": 61,
+      "float_hits": 6,
+      "exact_count": 6,
+      "exact_graph6": [
+        "E?~o",
+        "EEh_",
+        "EFz_",
+        "EQ~o",
+        "E]~o",
+        "E~~w"
+      ],
+      "targets": [
+        "5/8",
+        "5/6",
+        "5/9",
+        "1/2",
+        "5/12",
+        "1/3"
+      ]
+    },
+    "7": {
+      "graphs_seen": 507,
+      "float_hits": 11,
+      "exact_count": 11,
+      "exact_graph6": [
+        "F?B~o",
+        "F?`vo",
+        "F?ov_",
+        "F?o~_",
+        "F?~v_",
+        "FCOfw",
+        "FCQrW",
+        "FCp`_",
+        "FCXf_",
+        "FQhVw",
+        "F~~~w"
+      ],
+      "targets": [
+        "3/5",
+        "2/3",
+        "3/4",
+        "2/3",
+        "1/2",
+        "2/3",
+        "2/3",
+        "6/7",
+        "2/3",
+        "1/2",
+        "2/7"
+      ]
+    },
+    "8": {
+      "graphs_seen": 7442,
+      "float_hits": 10,
+      "exact_count": 10,
+      "exact_graph6": [
+        "G??F~w",
+        "G?B~vo",
+        "G?qa`_",
+        "G?zTb_",
+        "G?~vf_",
+        "GCOf?w",
+        "GCQr^o",
+        "GCXnf_",
+        "G]~v~w",
+        "G~~~~{"
+      ],
+      "targets": [
+        "7/12",
+        "7/15",
+        "7/8",
+        "7/12",
+        "7/16",
+        "7/9",
+        "1/2",
+        "1/2",
+        "7/24",
+        "1/4"
+      ]
+    },
+    "9": {
+      "graphs_seen": 197772,
+      "float_hits": 33,
+      "exact_count": 33,
+      "exact_graph6": [
+        "H???F~}",
+        "H??F?z{",
+        "H??FeW{",
+        "H??F~z{",
+        "H?AA@r}",
+        "H?AADxy",
+        "H?AB?v{",
+        "H?ABBq]",
+        "H?AFCp{",
+        "H?ABcXx",
+        "H?BE@rw",
+        "H?B@`zI",
+        "H?B~vrw",
+        "H?`@?b~",
+        "H?`@Cpv",
+        "H?`DA_{",
+        "H?`@`b{",
+        "H?`@cTt",
+        "H?`@dps",
+        "H?`DdbK",
+        "H?`DeGx",
+        "H?`DQgr",
+        "H?bB@_W",
+        "H?aNf`{",
+        "H?r@`bo",
+        "HCOceQd",
+        "HCOcbZ}",
+        "HCQRRQv",
+        "HEhbtjK",
+        "HFzf~z{",
+        "HQhTQj~",
+        "HQhV~z{",
+        "H~~~~~~"
+      ],
+      "targets": [
+        "4/7",
+        "2/3",
+        "2/3",
+        "4/9",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/5",
+        "2/3",
+        "2/3",
+        "4/5",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "2/3",
+        "8/9",
+        "1/2",
+        "2/3",
+        "2/3",
+        "1/2",
+        "1/2",
+        "4/9",
+        "8/27",
+        "2/5",
+        "1/3",
+        "2/9"
+      ]
+    },
+    "10": {
+      "graphs_seen": 9808209,
+      "float_hits": 28,
+      "exact_count": 28,
+      "exact_graph6": [
+        "I????B~~o",
+        "I???F~}~_",
+        "I?`@dTU~?",
+        "I??E@_K~?",
+        "I??E@bKN?",
+        "ICOf~z{~?",
+        "IUZurzmmo",
+        "I??FCpSJ?",
+        "I?BvUqw]?",
+        "I]~v~z~~o",
+        "I??F~z{~?",
+        "I?`DQhumO",
+        "I?aJb`o~?",
+        "I?B~vrw}?",
+        "I?rFf_{N?",
+        "ICOcaOc~w",
+        "ICOcaQuZW",
+        "ICOceQd^_",
+        "ICOceRkLo",
+        "I~~~~~~~w",
+        "I?AB?r_FG",
+        "I?BDA_gE?",
+        "ICOf@pSb?",
+        "I?ACJpw~_",
+        "I?`@?boBo",
+        "I?`@Eyy\\_",
+        "I?ouPjo{?",
+        "I?`bJaX}?"
+      ],
+      "targets": [
+        "9/16",
+        "3/7",
+        "1/2",
+        "3/4",
+        "3/4",
+        "1/3",
+        "3/10",
+        "3/4",
+        "9/20",
+        "9/40",
+        "3/8",
+        "1/2",
+        "1/2",
+        "9/25",
+        "9/20",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/5",
+        "3/4",
+        "9/10",
+        "3/5",
+        "1/2",
+        "3/4",
+        "1/2",
+        "1/2",
+        "1/2"
+      ]
+    }
+  },
+  "bicyclic": [
+    {
+      "graph6": "DFw",
+      "n": 5,
+      "m": 6,
+      "target": "2/3",
+      "degrees": [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "tau": "12"
+    },
+    {
+      "graph6": "DQ{",
+      "n": 5,
+      "m": 6,
+      "target": "2/3",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "tau": "9"
+    },
+    {
+      "graph6": "F?ov_",
+      "n": 7,
+      "m": 8,
+      "target": "3/4",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "tau": "16"
+    },
+    {
+      "graph6": "GCOf?w",
+      "n": 8,
+      "m": 9,
+      "target": "7/9",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "tau": "27"
+    },
+    {
+      "graph6": "H?`DA_{",
+      "n": 9,
+      "m": 10,
+      "target": "4/5",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "tau": "25"
+    }
+  ]
+}

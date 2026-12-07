@@ -1,0 +1,38 @@
+{
+  "path_rule": "S={(i,i+k): i=0..k-1}, k=ceil((n-1)/2)",
+  "cycle_odd_rule": "S={(i,i+floor(n/2)) mod n: i=0..ceil(n/2)-1}",
+  "cycle_even_ge8_rule": "S={(i,i+3) mod n: i=0,2,...,n-2}",
+  "cycle_n4": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "cycle_n6": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "source": "arXiv:2512.23527 open family extension (paths/cycles)"
+}

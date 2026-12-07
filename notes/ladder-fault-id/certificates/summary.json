@@ -1,0 +1,8 @@
+{
+  "theorem": "opt(L_m)=3 for 2<=m<=16; Construction A scored on m=2..16",
+  "all_ok": true,
+  "dependencies": [
+    "numpy",
+    "ortools"
+  ]
+}

@@ -1,0 +1,37 @@
+=== PATH theorem ===
+PASS path n=2 k=1 |S|=1 construction separates; LB ceil((n-1)/2) tight
+PASS path n=3 k=1 |S|=1 construction separates; LB ceil((n-1)/2) tight
+PASS path n=4 k=2 |S|=2 construction separates; LB ceil((n-1)/2) tight
+PASS path n=5 k=2 |S|=2 construction separates; LB ceil((n-1)/2) tight
+PASS path n=6 k=3 |S|=3 construction separates; LB ceil((n-1)/2) tight
+PASS path n=7 k=3 |S|=3 construction separates; LB ceil((n-1)/2) tight
+PASS path n=8 k=4 |S|=4 construction separates; LB ceil((n-1)/2) tight
+PASS path n=9 k=4 |S|=4 construction separates; LB ceil((n-1)/2) tight
+PASS path n=10 k=5 |S|=5 construction separates; LB ceil((n-1)/2) tight
+PASS path n=11 k=5 |S|=5 construction separates; LB ceil((n-1)/2) tight
+PASS path n=12 k=6 |S|=6 construction separates; LB ceil((n-1)/2) tight
+PASS path n=40 k=20 |S|=20 construction separates; LB ceil((n-1)/2) tight
+PATH summary: checked n=2..40, all_ok=True
+=== CYCLE theorem ===
+PASS cycle n=3 exhaustive_opt=2 claim=2 construction_sep=True
+PASS cycle n=4 exhaustive_opt=3 claim=3 construction_sep=True
+PASS cycle n=5 exhaustive_opt=3 claim=3 construction_sep=True
+PASS cycle n=6 exhaustive_opt=4 claim=4 construction_sep=True
+PASS cycle n=7 k=4 construction separates; matches LB ceil(n/2)
+PASS cycle n=8 k=4 construction separates; matches LB ceil(n/2)
+PASS cycle n=9 k=5 construction separates; matches LB ceil(n/2)
+PASS cycle n=10 k=5 construction separates; matches LB ceil(n/2)
+PASS cycle n=11 k=6 construction separates; matches LB ceil(n/2)
+PASS cycle n=12 k=6 construction separates; matches LB ceil(n/2)
+PASS cycle n=13 k=7 construction separates; matches LB ceil(n/2)
+PASS cycle n=14 k=7 construction separates; matches LB ceil(n/2)
+PASS cycle n=15 k=8 construction separates; matches LB ceil(n/2)
+PASS cycle n=16 k=8 construction separates; matches LB ceil(n/2)
+PASS cycle n=20 k=10 construction separates; matches LB ceil(n/2)
+PASS cycle n=30 k=15 construction separates; matches LB ceil(n/2)
+PASS cycle n=40 k=20 construction separates; matches LB ceil(n/2)
+CYCLE summary: checked n=3..40, all_ok=True
+=== Even-cycle combinatorial signatures ===
+Even-bit signatures distinct for even n=8..60: True
+=== Odd-cycle combinatorial signatures ===
+Odd-bit signatures distinct for odd n=3..59: True

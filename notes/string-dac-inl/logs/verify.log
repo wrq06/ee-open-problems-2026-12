@@ -1,0 +1,14 @@
+=== String / Kelvin DAC INL checker ===
+PASS: ub_ineq_N2to40
+PASS: ub_symbol_s_nonneg — expand diff=0
+PASS: ub_symbol_s_neg_at_bound
+PASS: ub_d_quadratic_N2to59
+PASS: crit_eps_is_1_over_N_N2to60 — INL(1/N)=1/(2N); eps<1/N => INL<=eps/2<1/(2N)
+PASS: even_N_INL_eq_eps_over_2_on_0_to_1overN
+PASS: odd_N_at_crit_equals_half_lsb — k=floor(N/2)+1 construction
+PASS: closed_eq_exhaustive_N2to12 — 44 pairs
+PASS: crit_table_N2to32 — 32 rows
+---
+PASS count: 9
+FAIL count: 0
+OVERALL: PASS

@@ -1,0 +1,5 @@
+{
+  "A": "S={(0,m-1),(m,2*m-1),(0,m)}  # both rails end-to-end + first rung",
+  "model": "Fiedorowicz\u2013Basu open-circuit; ladder = Cartesian P2\u25a1Pm",
+  "vertices": "top 0..m-1, bottom m..2m-1"
+}
