@@ -1,0 +1,2 @@
+# Optional, only for `python3 verify.py --full` (float prefilter).
+numpy>=1.24

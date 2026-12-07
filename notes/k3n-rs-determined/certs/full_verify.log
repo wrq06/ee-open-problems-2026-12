@@ -1,0 +1,34 @@
+=== K_3,n resistance-spectrum determination ===
+PASS exact RS(K_3,5)
+PASS exact RS(K_3,6)
+PASS exact RS(K_3,7)
+PASS exact RS(K_3,8)
+PASS exact RS(K_3,9)
+PASS exact RS(K_3,10)
+PASS n=5: e_β=0 ⇒ unique Foster (all γ, |E|=3n)
+PASS n=6: e_β=0 ⇒ unique Foster (all γ, |E|=3n)
+PASS n=8: e_β=0 ⇒ unique Foster (all γ, |E|=3n)
+PASS n=9: e_β=0 ⇒ unique Foster (all γ, |E|=3n)
+PASS n=7: e_β=0 Foster = all-γ or exceptional (3, 19, 0, 22)
+PASS n=10: e_β=0 Foster = all-γ or exceptional (2, 29, 0, 31)
+PASS n=5: no open β-edge signatures after 2.8+2.10
+PASS n=6: no open β-edge signatures after 2.8+2.10
+PASS n=7: no open β-edge signatures after 2.8+2.10
+PASS n=8: no open β-edge signatures after 2.8+2.10
+PASS n=9: no open β-edge signatures after 2.8+2.10
+PASS n=10: no open β-edge signatures after 2.8+2.10
+PASS n=5: degseq (n,n,n,3^n) uniquely realized by K_3,5
+PASS n=6: degseq (n,n,n,3^n) uniquely realized by K_3,6
+PASS n=7: degseq (n,n,n,3^n) uniquely realized by K_3,7
+PASS n=8: degseq (n,n,n,3^n) uniquely realized by K_3,8
+PASS n=9: degseq (n,n,n,3^n) uniquely realized by K_3,9
+PASS n=10: degseq (n,n,n,3^n) uniquely realized by K_3,10
+PASS census cert log n=5
+PASS census cert log n=6
+PASS census cert log n=7
+PASS nauty geng available
+PASS --full exact census unique for n=5 (0.3s)
+PASS --full exact census unique for n=6 (6.2s)
+PASS --full exact census unique for n=7 (300.2s)
+
+31 PASS / 0 FAIL
